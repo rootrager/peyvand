@@ -2,6 +2,10 @@
   <a href="README.md">فارسی</a> · <strong>English</strong>
 </p>
 
+<p align="center">
+  <img src="docs/assets/peyvand-banner.png" alt="Peyvand — Local AI Learning Harness" width="100%">
+</p>
+
 <h1 align="center">Peyvand (پیوند)</h1>
 
 <p align="center"><strong>A local AI learning harness — adaptive teaching, structured practice, protected assessments, and a persistent knowledge graph.</strong></p>
